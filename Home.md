@@ -1,6 +1,6 @@
 Welcome to the Resonate Wiki!
 
-Welcome to Resonate, our cutting-edge Data Science Capstone project led by [Dr. Wan Bae](https://github.com/baew-seattleu)## #  at Seattle University.
+Welcome to Resonate, our cutting-edge Data Science Capstone project led by [Dr. Wan Bae](https://github.com/baew-seattleu) at Seattle University.
 
 In the realm of Resonate, our mission is to revolutionize the way we interact with meeting data. Our project envisions an innovative application that allows users to effortlessly upload both audio and video recordings of their meetings. What sets us apart? Users can even upload a series of meetings, fostering a comprehensive understanding of their professional discussions.
 
